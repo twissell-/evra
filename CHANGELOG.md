@@ -5,6 +5,7 @@
 - Icons are now presets, like colors: a list you can edit in Timeline settings → Icons or from a card's options, saved with the timeline and in the defaults for new timelines. Pick any Lucide icon with the new icon picker. Changing a preset changes every card that uses it, and icons take the card's color.
 - The filter can pick icons, the way it picks colors, including cards with no icon, and there is a “Settings: icons” command.
 - Older timelines open unchanged: the twelve glyphs that were built in are replaced by Lucide icons in the default presets, and cards that used a glyph show its matching icon.
+- A linked card's description now also skips the note's quotes, callouts, tables and images, as it already did for headings and code. Text around an image or embed in the middle of a line is kept.
 
 ## 1.0.8
 
